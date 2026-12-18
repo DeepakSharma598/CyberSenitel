@@ -105,7 +105,7 @@ CREATE TABLE threat_intelligence (
     CONSTRAINT fk_threat_reporter
         FOREIGN KEY (reported_by)
         REFERENCES users(id)
-        ON DELETE SET NULL
+        ON DELETE SET null
 );
 
 CREATE INDEX idx_scans_user_id
